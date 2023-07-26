@@ -1,6 +1,6 @@
 ## Introduction
 
-The Amazon Product Price Scraper App is a web application designed to periodically scrape specific product prices from Amazon's website and provide real-time price information to its users. The app utilizes a web scraper to extract product prices and stores the data in a backend database. Users can then access this price data through an API when requesting prices for particular products.
+The Product Price Tracker is a web application designed to periodically scrape specific product prices from Amazon's website and provide real-time price information to its users. The app utilizes a web scraper to extract product prices and stores the data in a backend database. Users can then access this price data through an API when requesting prices for particular products.
 
 ## Requirements and Objectives
 
